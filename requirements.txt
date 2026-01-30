@@ -2,3 +2,4 @@ dnspython==2.7.0
 pymongo==4.12.0
 mysql-connector-python
 matplotlib
+neo4j
